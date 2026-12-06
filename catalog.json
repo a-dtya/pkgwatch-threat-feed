@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "last_updated": "2026-12-05T06:10:12.943Z",
+  "last_updated": "2026-12-06T05:56:29.015Z",
   "entries": [
     {
       "id": "GHSA-27f5-xjrr-q9ff",
@@ -313,16 +313,6 @@
       "summary": "Malicious Package in mx-nested-menu",
       "versions": [
         "0.1.30"
-      ],
-      "severity": "CRITICAL"
-    },
-    {
-      "id": "GHSA-4c87-gg2q-fc6m",
-      "package": "rc-calendar-jhorst",
-      "ecosystem": "npm",
-      "summary": "Malicious Package in rc-calendar-jhorst",
-      "versions": [
-        "8.4.3"
       ],
       "severity": "CRITICAL"
     },
