@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "last_updated": "2026-12-11T13:48:12.735Z",
+  "last_updated": "2026-12-13T11:48:52.262Z",
   "entries": [
     {
       "id": "GHSA-27f5-xjrr-q9ff",
@@ -15551,41 +15551,6 @@
         "5.3.0",
         "5.4.0",
         "5.5.0"
-      ],
-      "severity": "CRITICAL"
-    },
-    {
-      "id": "GHSA-4x83-5gw5-q346",
-      "package": "zodb3",
-      "ecosystem": "PyPI",
-      "summary": "Zope Object Database (ZODB) vulnerable to arbitrary Python code execution in ZEO storage servers",
-      "versions": [
-        "3.1.5",
-        "3.2.10",
-        "3.3.1",
-        "3.4.2",
-        "3.5.0",
-        "3.5.1",
-        "3.6.0",
-        "3.7.0",
-        "3.7.2",
-        "3.8.0",
-        "3.8.0a1",
-        "3.8.0b1",
-        "3.8.0b2",
-        "3.8.0b3",
-        "3.8.0b4",
-        "3.8.0c1",
-        "3.8.1",
-        "3.8.1b1",
-        "3.8.1b2",
-        "3.8.1b3",
-        "3.8.1b4",
-        "3.8.1b5",
-        "3.8.1b6",
-        "3.8.1b7",
-        "3.8.1b8",
-        "3.8.1b9"
       ],
       "severity": "CRITICAL"
     }
